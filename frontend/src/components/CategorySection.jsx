@@ -1,12 +1,13 @@
 
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
+import wholeMilletsImage from "../assets/whole-millets.png";
 
 const categories = [
-  {
-    name: "Whole Millets",
-    image: "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=700&q=85",
-  },
+{
+  name: "Whole Millets",
+  image: wholeMilletsImage,
+},
   {
     name: "Millets Flour",
     image: "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=700&q=85",
